@@ -325,7 +325,7 @@ st.subheader("📋 Sales Records")
 
 st.dataframe(
     filtered,
-    use_container_width=True
+    width="stretch"
 )
 
 
