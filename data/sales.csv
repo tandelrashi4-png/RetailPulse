@@ -1,1 +1,11 @@
-
+Date,Product,Category,Customer_ID,Quantity,Price
+2026-01-01,Laptop,Electronics,C001,2,50000
+2026-01-02,Mobile,Electronics,C002,1,25000
+2026-01-03,Shoes,Fashion,C003,3,2000
+2026-01-04,T-Shirt,Fashion,C004,5,800
+2026-01-05,Headphones,Electronics,C005,2,1500
+2026-01-06,Watch,Accessories,C006,1,3000
+2026-01-07,Bag,Accessories,C007,2,2500
+2026-01-08,Laptop,Electronics,C008,1,55000
+2026-01-09,Mobile,Electronics,C009,4,22000
+2026-01-10,Shoes,Fashion,C010,2,1800
